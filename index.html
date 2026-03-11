@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marylou REJEAUD - Data & IA</title>
+    
+    <script src="https://code.jquery.com/pep/0.4.3/pep.js"></script>
+    <script>
+    (function (_config) {
+        var script = document.createElement("script");
+        script.src = "https://tag.aticdn.net/piano-analytics.js";
+        script.async = true;
+        script.dataset.config = JSON.stringify(_config);
+        script.onload = function() {
+            pa.sendEvent('page.display', { 'page': document.title, 'page_chapter1': 'Portfolio' });
+            document.querySelectorAll('nav a').forEach(function(link) {
+                link.addEventListener('click', function(e) {
+                    pa.sendEvent('click.navigation', { 'click_chapter1': 'Menu', 'click_label': this.innerText });
+                });
+            });
+            console.log('Piano Analytics : Ready');
+        };
+        document.head.appendChild(script);
+    })({ site: 648299, collectDomain: "https://fjqqzhr.pa-cd.com", consentDefaultMode: "exempt" });
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="projets.html">Projets</a>
+        <a href="experience.html">Expérience</a>
+        <a href="etudes.html">Études</a>
+        <a href="tamagotchi.html">Little Buddy</a> 
+    </nav>
+
+    <main>
+
+        <div class="profile-container">
+            <svg class="blob-portrait" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                
+                <defs>
+                    <clipPath id="blobClip">
+                        <path d="M43.1,-68.5C56.2,-58.6,67.5,-47.3,72.3,-33.9C77.2,-20.5,75.5,-4.9,74.2,11.3C72.9,27.6,71.9,44.5,63.8,57.2C55.7,69.8,40.6,78.2,25.5,79.2C10.4,80.1,-4.7,73.6,-20.9,69.6C-37.1,65.5,-54.5,63.9,-66,54.8C-77.5,45.8,-83.2,29.3,-85.7,12.3C-88.3,-4.8,-87.7,-22.3,-79.6,-34.8C-71.5,-47.3,-55.8,-54.9,-41.3,-64.2C-26.7,-73.6,-13.4,-84.7,0.8,-86C15,-87.2,29.9,-78.5,43.1,-68.5Z" transform="translate(100 100)"/>
+                    </clipPath>
+                </defs>
+
+                <image href="Image/portrait.PNG" 
+                       width="200" height="200" 
+                       preserveAspectRatio="xMidYMid slice" 
+                       clip-path="url(#blobClip)" 
+                       class="blob-image" />
+
+                <path id="textPath" d="M 100, 100 m -95, 0 a 95,95 0 1,1 190,0 a 95,95 0 1,1 -190,0" fill="none"/>
+
+                <text class="text-content">
+                    <textPath href="#textPath" startOffset="0%">
+                        MARYLOU REJEAUD • DATA & IA • MARYLOU REJEAUD • DATA & IA •
+                    </textPath>
+                </text>
+            </svg>
+        </div>
+
+        <div class="container" style="padding-top: 1rem;">
+            <div class="card">
+                <h2>Bienvenue !</h2>
+                <p>Après plusieurs années dans la logistique et le commerce international, où mon intérêt pour la donnée s'est naturellement affirmé, je poursuis aujourd'hui un Master Data & IA pour mettre ma rigueur et mon appétence analytique au service de projets data concrets.</p>
+                <p><strong>Langues :</strong> Français (maternel), Anglais (courant - 1 an et demi d'expérience aux USA).</p>
+                <p><strong>Le petit plus :</strong> Je cuisine la meilleure carbonnade flamande !</p>
+            </div>
+        </div>
+
+    </main>
+    
+    <footer>
+        <div class="lamp-container">
+            <div class="lava-lamp" id="lava-lamp">
+                <div class="bubble b1"></div>
+                <div class="bubble b2"></div>
+                <div class="bubble b3"></div>
+                <div class="bubble b4"></div>
+                <div class="bubble cursor-blob" id="cursor-blob"></div>
+            </div>
+    
+            <div class="footer-content">
+                <p>&copy; 2026 Marylou REJEAUD - Tous droits réservés.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/marylou-rejeaud/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    
+        <svg style="visibility: hidden; position: absolute;" width="0" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1">
+            <defs>
+                <filter id="goo">
+                    <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />    
+                    <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9" result="goo" />
+                    <feComposite in="SourceGraphic" in2="goo" operator="atop"/>
+                </filter>
+            </defs>
+        </svg>
+    
+        <div id="cookie-banner" class="cookie-banner">
+            <p><strong>Cookies & Data :</strong> J'utilise des cookies anonymes. On y va ?</p>
+            <div class="cookie-buttons">
+                <button id="refuse-cookie" class="cookie-btn-secondary">Non</button>
+                <button id="accept-cookie" class="cookie-btn">Oui, let's go</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
